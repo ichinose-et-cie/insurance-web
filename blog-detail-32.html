@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | 一之瀬 律 Official Site</title>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LW717RR90X"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-LW717RR90X');
+    </script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Zen+Maru+Gothic:wght@400;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/blog-common.css">
+    
+</head>
+
+<script src="blog-master.js" defer></script>
+
+<script>
+    // DOMContentLoadedイベントの中で実行することで、要素が存在することを保証します
+    window.addEventListener('DOMContentLoaded', () => {
+        const postData = BLOG_POSTS["post-32"]; 
+        
+        document.getElementById('post-date').innerText = postData.date;
+        document.getElementById('post-title').innerText = postData.title;
+        document.getElementById('post-subtitle').innerText = postData.subtitle;
+    });
+</script>
+
+<body>
+
+    <div class="container">
+        <header>
+            <div class="logo"><a href="index.html">RITSU ICHINOSE</a></div>
+            <nav>
+                <a href="index.html">TOP</a>
+                <a href="blog.html">BLOG LIST</a>
+            </nav>
+        </header>
+
+        <article>
+           <header class="entry-header">
+                <span id="post-date" class="entry-date"></span>
+                
+                <!-- タイトルとサブタイトルをdivで囲むとレイアウトが安定します -->
+                <div class="title-group">
+                    <h1 id="post-title" class="entry-title"></h1>
+                    <p id="post-subtitle" class="entry-subtitle"></p>
+                </div>
+            </header>
+            <div class="entry-content">
+                <p>今年、ある保険の仲介サイトが、契約者に付与していたポイントが保険業法に違反する可能性があるとして、サイトを停止しました。</p>
+                <p>保険に「ポイント」が付くのは、本当にお得なのでしょうか。結論から言うと、ポイントは「割引」ではなく、保険会社が顧客とつながり続けるための仕組みです。保険選びの決め手にしないのが、安全です。</p>
+
+                <h2>ポイント還元の実態は、保険料の1〜3%程度</h2>
+                <p>保険料の支払いに応じてポイントが貯まる商品は、すでに珍しくありません。還元率は、商品や時期によって異なりますが、保険料の1%前後が目安で、多くても3%程度です。</p>
+
+                <ul>
+                    <li><b>還元率の例：</b> 保険料の1%を付与する商品のほか、最大2%に、提携カードでの支払いで1%を上乗せし、合計3%とする商品もあります。</li>
+                    <li><b>金額の感覚：</b> 月払いの保険料が1万円なら、1%で月100円（年1,200円）、3%でも年3,600円です。</li>
+                    <li><b>上限や期限がある：</b> 1か月あたりの付与の上限や、ポイントの有効期限が決められていることが多くあります。</li>
+                </ul>
+
+                <h2>なぜ保険会社は、ポイントを付けるのか</h2>
+
+                <div class="concept-box">
+                    <strong>ポイントは「値引き」ではなく「顧客との接点」</strong>
+                    保険は、一度契約すると長く続く商品。ポイントは保険料そのものを下げる手段ではなく、自社グループやアプリ、提携サービスといった「経済圏」に顧客をつなぎとめるための仕組みとして使われる。ポイントを軸にすれば、契約後も顧客との接点を持ち続けられる。
+                </div>
+
+                <ul>
+                    <li><b>選ばれやすくなる：</b> 複数の商品を比較されたとき、ポイントが付くことで、候補に残りやすくなります。</li>
+                    <li><b>囲い込める：</b> 保険の契約をきっかけに、同じ経済圏の他のサービスの利用につなげられます。</li>
+                    <li><b>将来の顧客と接点を持てる：</b> 保険に心理的な壁を感じる若い世代にも、ポイントを入り口に、共済や提携ジムなどの優待サービスを通じて接点を持ち、将来の契約につなげる狙いがあります。</li>
+                </ul>
+
+                <h2>実は、保険のポイントには「ルールの線引き」がある</h2>
+
+                <div class="concept-box">
+                    <strong>保険業法の「特別の利益」の禁止</strong>
+                    保険業法は、保険の契約者に対して、保険料の割引や割戻し、その他の特別の利益を提供することを禁止している。ポイントを付与すること自体は認められているが、ポイントに応じたキャッシュバックは、割引にあたるとして禁止されている。
+                </div>
+
+                <p>この規制は、2026年6月に施行された改正保険業法でも、範囲が広げられました。冒頭の仲介サイトの件も、この線引きが関係しています。報道によると、ポイントが現金のように使えるようになったことで「特別の利益」にあたる可能性が出て、同サイトは保険の募集を取りやめ、サイトを停止しました。</p>
+
+                <p>ポイントは、使い道が現金に近づくほど、「割引」との境目があいまいになります。保険会社や仲介サイトが、ポイントの設計に慎重になるのは、そのためです。</p>
+
+                <div class="highlight-quote">
+                    ポイントは、「割引」と紙一重。<br>
+                    だからこそ、付与の条件や中身は、変わり得るものです。
+                </div>
+
+                <h2>「お得」に感じるポイントは、企業にとって「おいしい」仕組み</h2>
+                <p>契約者にとって、ポイントは「おまけ」で、少しお得に感じるものです。一方、企業側から見ると、ポイントは、小さなコストで長い関係を手に入れられる、合理的でおいしい仕組みでもあります。</p>
+
+                <div class="concept-box">
+                    <strong>1%の還元と、30年の契約</strong>
+                    月払いの保険料が1万円の保険を30年続けると、支払総額は360万円になる。還元率が1%なら、ポイントは総額で約3.6万円。契約者にとっては「年1,200円のおまけ」でも、企業にとっては、約3.6万円の還元で、360万円規模の契約を獲得し、長く続けてもらえる計算になる（単純化した試算）。
+                </div>
+
+                <p>これは、悪いことではありません。ただ、仕組みを知ったうえで付き合うことが大切です。</p>
+
+                <ul>
+                    <li><b>先に、保障と保険料で選ぶ：</b> ポイントは、同程度の候補が並んだときの、最後の判断材料にとどめます。</li>
+                    <li><b>ポイントを理由に、見直しを後回しにしない：</b> 経済圏の中にいると、乗り換えにくくなります。保障は、ライフステージに合わせて、定期的に見直します。</li>
+                    <li><b>付与の条件や期限、上限を確認する：</b> ポイントは、約束された割引ではなく、条件や中身が変わり得るものです。</li>
+                </ul>
+
+                <div class="highlight-quote">
+                    ポイントは、契約者にとっては「おまけ」でも、<br>
+                    企業にとっては、長い関係への「入場券」。
+                </div>
+
+                <p>お得に感じたときこそ「誰にとっておいしいのか」を、構造的に考えてみる事が大切です。</p>
+            </div>
+
+            <footer class="article-footer">
+                <a href="blog.html" class="back-link">← BLOG LIST</a>
+                <div class="sns-share" style="font-size: 0.8rem; font-weight: bold; opacity: 0.7;">
+                    SHARE: <a href="https://x.com/Ritsu_Ichinose" style="margin-left:10px; color:inherit; text-decoration: none;">X</a> 
+                </div>
+            </footer>
+        </article>
+
+        <footer>
+            &copy; 2026 Ritsu Ichinose. All rights reserved.
+        </footer>
+    </div>
+
+</body>
+</html>
