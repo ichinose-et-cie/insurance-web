@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | 一之瀬 律 Official Site</title>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LW717RR90X"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-LW717RR90X');
+    </script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Zen+Maru+Gothic:wght@400;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/blog-common.css">
+
+</head>
+
+<script src="blog-master.js" defer></script>
+
+<script>
+    // DOMContentLoadedイベントの中で実行することで、要素が存在することを保証します
+    window.addEventListener('DOMContentLoaded', () => {
+        const postData = BLOG_POSTS["post-35"];
+
+        document.getElementById('post-date').innerText = postData.date;
+        document.getElementById('post-title').innerText = postData.title;
+        document.getElementById('post-subtitle').innerText = postData.subtitle;
+    });
+</script>
+
+<body>
+
+    <div class="container">
+        <header>
+            <div class="logo"><a href="index.html">RITSU ICHINOSE</a></div>
+            <nav>
+                <a href="index.html">TOP</a>
+                <a href="blog.html">BLOG LIST</a>
+            </nav>
+        </header>
+
+        <article>
+           <header class="entry-header">
+                <span id="post-date" class="entry-date"></span>
+
+                <!-- タイトルとサブタイトルをdivで囲むとレイアウトが安定します -->
+                <div class="title-group">
+                    <h1 id="post-title" class="entry-title"></h1>
+                    <p id="post-subtitle" class="entry-subtitle"></p>
+                </div>
+            </header>
+            <div class="entry-content">
+                <p>「いつもの洗剤が切れたら買っておいて」。AIエージェントにそう頼んでおけば、探して、比べて、決済まで済ませてくれる。そんな買い方が、少しずつ現実に近づいています。</p>
+                <p>では、AIが数量を間違えたり、似た名前の高い商品を買ったりしたら、その代金は誰が払うのでしょうか。便利さの裏で、いま金融機関が急いで線を引いているのが、この責任の置き場所です。</p>
+
+                <h2>任せたAIは、「自分の手」とみなされる</h2>
+                <p>米国の大手銀行はこの秋、顧客への注意喚起を相次いで出しました。AIサービスを使う場合、その行動の責任は利用者にある。AIは指示を誤解したり、意図しない処理をしたりして、大きな損失につながることがある。承認された取引は取り消せない場合がある、といった内容です。</p>
+                <p>ポイントは、AIエージェントが「外部の侵入者」ではなく、「利用者本人の延長」として扱われ得ることです。アカウントを乗っ取られた被害とは逆で、自分が権限を渡した相手のミスは、自分のミスに近づいていきます。</p>
+
+                <h2>日本でも始まった「任せる仕組み」づくり</h2>
+
+                <div class="concept-box">
+                    <strong>AIに任せる前に決める3つ</strong>
+                    ①そのAIは誰の代理か<br>
+                    ②どこまでの金額・範囲を任せるか<br>
+                    ③間違えたときに、誰がどう取り消すか<br>この3つが曖昧なまま権限だけ渡すと、便利さと責任が釣り合わなくなる。
+                </div>
+
+                <p>日本でも、三菱UFJ銀行など5社が12月8日、AIエージェントによる購買・決済の信頼性を支える仕組み「Agentic Payment」の検討・検証を始めると発表しました。AIエージェントの識別、利用者からの委任関係の確認、権限・同意の管理、取引記録の保存・共有を検討し、誤購入や不正利用が起きた場合の調査・返金・紛議対応についても、関係事業者の役割と責任を整理するとしています。実証実験は2027年3月中の開始を目指す段階です。</p>
+                <p>金融庁も11月24日に始めた研究会で、AIエージェントの本人真正性や委任された権限をどう検証するか、誤った判断や権限外の動作があった場合の責任の所在を検討テーマに挙げています。つまり日本では、ルールが固まったのではなく、まさに線引きを作っている最中です。</p>
+
+                <h2>怖いのは、AIのミスより「権限の渡し方」</h2>
+
+                <ul>
+                    <li><b>金額の上限：</b> 1回いくらまで、1か月いくらまでなら自動でよいのか。</li>
+                    <li><b>範囲の限定：</b> 日用品の補充は任せても、旅行や高額商品は承認制にするのか。</li>
+                    <li><b>記録と取消し：</b> 何を根拠に買ったのかが後から追え、間違いに気づいたときに止められるのか。</li>
+                </ul>
+
+                <p>これは、家族にカードを預ける場合と似ています。信頼しているかどうかと、使える範囲を決めているかどうかは、別の話です。AIが相手でも、その区別は変わりません。</p>
+                <p>AIの精度が上がっても、指示の曖昧さは残ります。「安い方で」と頼んだのに、送料込みでは高い方だった。「いつもの」が、値上がりした別容量だった。こうしたズレは、技術の問題というより、任せる範囲の設計の問題です。</p>
+
+                <div class="highlight-quote">
+                    AIに任せる時代の安全は、AIの賢さだけでは決まらない。<br>
+                    任せる範囲と、止める仕組みの設計で決まる。
+                </div>
+
+                <h2>保険や補償は、後から追いつく</h2>
+                <p>では、誤購入の損失を保険で埋められるのでしょうか。現時点では、個人のAI誤購入を正面から補償する仕組みが広く用意されているわけではありません。クレジットカードの不正利用補償も、自分が権限を渡した取引では扱いが変わり得ます。</p>
+                <p>新しいリスクが出てくると、まず利用規約で責任の置き場所が決まり、次に認証や上限設定のような予防の仕組みが整い、補償はその後から付いてくることが多いものです。AIエージェントも、その順番をたどりそうです。</p>
+
+                <h2>任せる前に、止め方を決めておく</h2>
+                <p>AIに買い物を任せること自体を、怖がる必要はありません。ただ、パスワードをそのまま渡すような任せ方と、上限と範囲と記録を決めた任せ方では、起きることの重さが違います。</p>
+                <p>便利な道具ほど、最初に決めるのは「何ができるか」ではなく「どこまで任せるか」です。AIに財布を渡す前に、任せる上限と止め方を決めておくことが、これからの新しい「備え」になりそうです。</p>
+            </div>
+
+            <footer class="article-footer">
+                <a href="blog.html" class="back-link">← BLOG LIST</a>
+                <div class="sns-share" style="font-size: 0.8rem; font-weight: bold; opacity: 0.7;">
+                    SHARE: <a href="https://x.com/Ritsu_Ichinose" style="margin-left:10px; color:inherit; text-decoration: none;">X</a>
+                </div>
+            </footer>
+        </article>
+
+        <footer>
+            &copy; 2026 Ritsu Ichinose. All rights reserved.
+        </footer>
+    </div>
+
+</body>
+</html>
