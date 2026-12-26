@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | 一之瀬 律 Official Site</title>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LW717RR90X"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-LW717RR90X');
+    </script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Zen+Maru+Gothic:wght@400;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/blog-common.css">
+
+</head>
+
+<script src="blog-master.js" defer></script>
+
+<script>
+    // DOMContentLoadedイベントの中で実行することで、要素が存在することを保証します
+    window.addEventListener('DOMContentLoaded', () => {
+        const postData = BLOG_POSTS["post-36"];
+
+        document.getElementById('post-date').innerText = postData.date;
+        document.getElementById('post-title').innerText = postData.title;
+        document.getElementById('post-subtitle').innerText = postData.subtitle;
+    });
+</script>
+
+<body>
+
+    <div class="container">
+        <header>
+            <div class="logo"><a href="index.html">RITSU ICHINOSE</a></div>
+            <nav>
+                <a href="index.html">TOP</a>
+                <a href="blog.html">BLOG LIST</a>
+            </nav>
+        </header>
+
+        <article>
+           <header class="entry-header">
+                <span id="post-date" class="entry-date"></span>
+
+                <!-- タイトルとサブタイトルをdivで囲むとレイアウトが安定します -->
+                <div class="title-group">
+                    <h1 id="post-title" class="entry-title"></h1>
+                    <p id="post-subtitle" class="entry-subtitle"></p>
+                </div>
+            </header>
+            <div class="entry-content">
+                <p>2027年1月から、0歳から17歳までの子どもも、NISAのつみたて投資枠を使えるようになります。通称「こどもNISA」です。</p>
+                <p>教育資金の置き場所として注目されていますが、始める前に一度だけ確認しておきたいことがあります。積み上がったお金は、誰のものになるのでしょうか。</p>
+
+                <h2>積み上がった600万円は、子どものもの</h2>
+
+                <div class="concept-box">
+                    <strong>こどもNISAの基本（2027年1月開始）</strong>
+                    対象：0〜17歳<br>
+                    年間投資枠：60万円（月5万円が目安）<br>
+                    非課税保有限度額：600万円<br>
+                    子ども名義の口座。払い出しは原則制限され、12歳になる年以降は本人の教育費・生活費に充てる場合など、要件を満たした場合に限られる。
+                </div>
+
+                <p>こどもNISAは、子ども名義の口座です。親や祖父母が入れたお金は、その時点で子どもへの贈与となり、子どもの財産になります。未成年の間は親権者が管理しますが、親のお金に戻すことはできません。</p>
+                <p>そして18歳になれば、使い道を決めるのは子ども本人です。教育資金のつもりで積み立てたお金が、18歳で本人が自由に使えるお金になる。この点は、親名義のNISAと決定的に違います。</p>
+
+                <h2>学資保険とは、役割が違う</h2>
+                <p>学資保険は、契約者である親が保険料を払い、決めた時期に決めた金額を受け取る「保険」です。親に万一のことがあれば、以後の保険料が免除される保障を持つ商品もあります。お金の所有も使い道も、親の側にあります。</p>
+                <p>こどもNISAは、増減を引き受けて子ども名義で積み上げる「投資」です。増える可能性はありますが、元本割れもあります。役割が違うので、学資保険の代わりにはなりません。</p>
+
+                <div class="highlight-quote">
+                    学資保険は、親に万一のことがあっても教育資金を届ける<br>
+                    「保険」。<br>
+                    こどもNISAは、増減を引き受けて子ども名義で積み上げる<br>
+                    「投資」。<br>
+                    役割が違うので、代わりにはならない。
+                </div>
+
+                <h2>「余剰資金だから」で回す前に</h2>
+
+                <ul>
+                    <li><b>親のNISAが先：</b> 親のつみたて枠が余っているなら、まずそちらを使う方が、引き出しの自由度も所有も親のままです。</li>
+                    <li><b>引き出せなさ：</b> 払い出しは原則制限されます。12歳になる年以降は本人の教育費・生活費なら要件を満たせば使えますが、それより前の塾や習い事などには回しにくいお金です。</li>
+                    <li><b>贈与であること：</b> 入れるお金は子どもへの贈与です。年間枠60万円は贈与税の基礎控除110万円の範囲内なので、他に贈与がなければ税金の心配はほぼありません。大切なのは税金より、「渡したお金である」と意識することです。</li>
+                    <li><b>口座は変えられない：</b> 金融機関の変更はできません。廃止して別の金融機関で開き直すことはできますが、課税上の留意点があるため、最初の口座選びが長く効きます。</li>
+                </ul>
+
+                <p>年間60万円を18年続けると1,080万円になりますが、非課税の上限は600万円です。満額を続ければ10年で枠を使い切ります。「月5万円を18年」という設計にはならない点も、見落としやすいところです。</p>
+
+                <p>ジュニアNISAとの違いも押さえておきたいところです。ジュニアNISAは年間80万円まででしたが、こどもNISAは60万円。その代わり、非課税で持てる上限は600万円に広がりました。教育資金として使い切るのではなく、子ども自身の資産形成の入口にもなる制度だと言えます。</p>
+                <p>たとえば、大学の入学金のように「その日に必ず要るお金」は、預金や学資保険のような確実な置き場所に。時期も金額も幅があるお金は、こどもNISAで増やすことを狙う。こう分けておくと、相場が下がった年に入学が重なっても慌てずに済みます。</p>
+                <h2>それでも使う意味がある家庭</h2>
+                <p>祖父母が孫へ教育資金を渡したい場合、子ども名義の口座は、お金の出どころと使い道を切り分ける器になります。18歳以降も成人のNISAにつながるため、教育資金で使い切らなかった分は、子ども自身の資産形成として残せます。親のNISA枠を使い切った家庭には、追加の非課税枠にもなります。</p>
+                <p>大切なのは、「余剰資金だからこどもNISAへ」と安易に回す前に、そのお金が誰のものになり、誰が使い道を決めるのかを一度考えることです。教育資金の置き場所は、家計全体の順序の中で決めたいものですね。</p>
+            </div>
+
+            <footer class="article-footer">
+                <a href="blog.html" class="back-link">← BLOG LIST</a>
+                <div class="sns-share" style="font-size: 0.8rem; font-weight: bold; opacity: 0.7;">
+                    SHARE: <a href="https://x.com/Ritsu_Ichinose" style="margin-left:10px; color:inherit; text-decoration: none;">X</a>
+                </div>
+            </footer>
+        </article>
+
+        <footer>
+            &copy; 2026 Ritsu Ichinose. All rights reserved.
+        </footer>
+    </div>
+
+</body>
+</html>
