@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | 一之瀬 律 Official Site</title>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LW717RR90X"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-LW717RR90X');
+    </script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Zen+Maru+Gothic:wght@400;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/blog-common.css">
+
+</head>
+
+<script src="blog-master.js" defer></script>
+
+<script>
+    // DOMContentLoadedイベントの中で実行することで、要素が存在することを保証します
+    window.addEventListener('DOMContentLoaded', () => {
+        const postData = BLOG_POSTS["post-37"];
+
+        document.getElementById('post-date').innerText = postData.date;
+        document.getElementById('post-title').innerText = postData.title;
+        document.getElementById('post-subtitle').innerText = postData.subtitle;
+    });
+</script>
+
+<body>
+
+    <div class="container">
+        <header>
+            <div class="logo"><a href="index.html">RITSU ICHINOSE</a></div>
+            <nav>
+                <a href="index.html">TOP</a>
+                <a href="blog.html">BLOG LIST</a>
+            </nav>
+        </header>
+
+        <article>
+           <header class="entry-header">
+                <span id="post-date" class="entry-date"></span>
+
+                <!-- タイトルとサブタイトルをdivで囲むとレイアウトが安定します -->
+                <div class="title-group">
+                    <h1 id="post-title" class="entry-title"></h1>
+                    <p id="post-subtitle" class="entry-subtitle"></p>
+                </div>
+            </header>
+            <div class="entry-content">
+                <p>「毎年110万円以下なら、贈与税はかからない」。生前贈与の話で、よく聞く言葉です。</p>
+                <p>ただ、この110万円の仕組みと、相続のときの計算は、別の話です。2027年から、その違いが少しずつ大きくなっていきます。</p>
+
+                <h2>まず、暦年贈与の仕組みから</h2>
+                <p>暦年贈与（暦年課税）は、1月1日から12月31日までの1年間に、もらった財産の合計で計算する方法です。</p>
+                <p>基礎控除110万円は、もらった人ごとに1年分まとめて110万円です。父から100万円、母から100万円もらえば合計200万円で、110万円を超えた90万円分に贈与税がかかります。「あげる人ごとに110万円」ではない点が、よくある誤解です。</p>
+                <p>合計が110万円以下なら、贈与税はかからず、申告も不要です。だから暦年贈与は「毎年110万円ずつ、少しずつ渡す」形が基本になります。</p>
+
+                <div class="concept-box">
+                    <strong>暦年贈与と生前贈与加算</strong>
+                    暦年贈与：1年間にもらった合計から110万円を引いた残りに贈与税がかかる。110万円以下なら贈与税なし・申告不要<br>
+                    生前贈与加算：相続等で財産を取得した人が、亡くなった人から一定期間内に受けた暦年贈与は、贈与税がかかったかどうかに関係なく、贈与時の価額が相続税の課税価格に足し戻される<br>
+                    払った贈与税は相続税から控除されるので、二重にはかからない。
+                </div>
+
+                <h2>110万円以下でも、相続の計算に戻ってくる</h2>
+                <p>相続や遺贈で財産を取得した人が、亡くなった人から一定期間内に暦年贈与を受けていた場合、その分は相続税の計算に足し戻されます。これが生前贈与加算です。</p>
+                <p>贈与税を払っていた分は、相続税から控除されるので二重にはかかりません。問題は、110万円以下で贈与税を払っていない分です。控除する税額がないので、足し戻された分だけ相続税の計算対象が増えます。</p>
+                <p>つまり「110万円以下だから贈与は終わり」ではなく、「贈与税はかからなかったが、相続のときに計算へ戻ってくるかもしれない」が正確な姿です。なお、相続税自体がかからない家庭では、足し戻されても相続税は発生しません。</p>
+
+                <div class="highlight-quote">
+                    贈与税がかからないことと、<br>
+                    相続税の計算から消えることは、<br>
+                    別の話。<br>
+                    「110万円以下だから終わり」ではない。
+                </div>
+
+                <h2>7年加算は、これから段階的に始まる</h2>
+                <p>足し戻しの対象期間は、これまで相続開始前3年以内でした。2024年1月1日以後の贈与から7年以内へ延びることになりましたが、いきなり7年になるわけではありません。</p>
+                <p>相続開始日が2026年12月31日までは3年以内、2027年1月1日から2030年12月31日までは2024年1月1日から死亡の日まで、2031年1月1日以後が相続開始前7年以内です。延びた期間の贈与には、合計額から総額100万円までは加算しない配慮もあります。</p>
+                <p>「もう7年になっている」と思っていた方も多いのではないでしょうか。実際に延び始めるのは、2027年の相続からです。</p>
+                <p>一方で、加算されるのは相続等で財産を取得した人が受けた贈与だけです。相続人でない孫への贈与は、原則として加算の対象になりません。誰に渡すかで、結果が変わります。</p>
+
+                <h2>もう一つの渡し方、相続時精算課税</h2>
+                <p>大きな財産を早く渡したい場合の選択肢が、相続時精算課税です。年110万円の基礎控除に加えて、累計2,500万円までの特別控除があるため、その範囲なら贈与時点の税金はかかりません。</p>
+                <p>ただし、これは非課税ではなく先送りです。基礎控除110万円の分を除き、贈与した財産は相続のときに足し戻されて精算されます。一度選択すると、同じ贈与者からの贈与について暦年課税へ戻ることもできません。</p>
+                <p>暦年贈与は「その年で完結する税金」、相続時精算課税は「相続のときまで精算を持ち越す税金」。どちらが合うかは、財産の大きさと家族構成で変わります。</p>
+
+                <h2>本当に増えるのは、記録の期間</h2>
+                <p>7年化で本当に増えるのは、税金の額より、記録を残す期間ではないでしょうか。</p>
+                <p>相続の申告では、過去の贈与を家族が思い出し、金額と時期を説明できる必要があります。3年分なら覚えていても、7年分となると話は変わります。通帳の記録、贈与契約書、振込の控え。記録がなければ、家族が揉める材料になります。</p>
+                <p>生前贈与は節税のテクニックである前に、家族の中で「いつ、誰に、何を渡したか」を共有する設計の問題だと思います。渡す時期を早めることより、渡し方の記録と合意を残すこと。それが、残された家族を守るのではないでしょうか。みなさんの家庭では、生前贈与の記録をどう残していますか。</p>
+            </div>
+
+            <footer class="article-footer">
+                <a href="blog.html" class="back-link">← BLOG LIST</a>
+                <div class="sns-share" style="font-size: 0.8rem; font-weight: bold; opacity: 0.7;">
+                    SHARE: <a href="https://x.com/Ritsu_Ichinose" style="margin-left:10px; color:inherit; text-decoration: none;">X</a>
+                </div>
+            </footer>
+        </article>
+
+        <footer>
+            &copy; 2027 Ritsu Ichinose. All rights reserved.
+        </footer>
+    </div>
+
+</body>
+</html>
